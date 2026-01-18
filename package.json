@@ -1,0 +1,18 @@
+{
+  "name": "yangiliklar-wb-saytti",
+  "version": "1.0.0",
+  "description": "**Biznes Pro** - bu biznesingizni boshqarish, daromad va xarajatlarni kuzatish uchun mo'ljallangan professional, offline ishlaydigan ilova.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.0.1",
+    "@capacitor/cli": "^8.0.1",
+    "@capacitor/core": "^8.0.1"
+  }
+}
